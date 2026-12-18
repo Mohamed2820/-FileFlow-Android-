@@ -1,3 +1,4 @@
+// © 2026 Mohamed Hisham. All rights reserved. See LICENSE.
 package com.mohamed.fileflow
 
 import android.content.Intent

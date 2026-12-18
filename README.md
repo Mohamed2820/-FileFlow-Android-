@@ -1,5 +1,7 @@
 # FileFlow Android
 
+**العربية: [README.ar.md](README.ar.md)**
+
 Native Android file archive and file manager built with Kotlin and Jetpack Compose.
 
 ## Product rules

@@ -4,3 +4,20 @@ local.properties
 .idea/
 *.iml
 .DS_Store
+
+# --- local secrets and tooling (added by project hardening) ---
+.env
+.env.*
+!.env.decoy
+!*.decoy
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
